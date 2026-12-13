@@ -1,7 +1,7 @@
 ﻿using System;
 
 // Eren Yaşar (ekip lideri, depo sahibi)
-// Bu dosya: program akışı, menü (switch), geçersiz veri kontrolü (TryParse döngüsü)
+// Bu dosya: program akışı, menü (switch), geçersiz veri kontrolü (TryParse döngüsü).
 partial class Program
 {
     static void Main()
